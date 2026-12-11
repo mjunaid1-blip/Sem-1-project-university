@@ -1,0 +1,5 @@
+"SL101" "Islamabad" "Karachi" "Daily 09:00" 30 18500
+"SL102" "Karachi" "Islamabad" "Daily 13:00" 30 19000
+"SL103" "Lahore" "Karachi" "Daily 11:30" 24 16000
+"SL104" "Islamabad" "Lahore" "Daily 16:00" 18 12000
+"SL105" "Lahore" "Islamabad" "Daily 18:30" 24 12500

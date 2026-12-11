@@ -1,0 +1,3 @@
+1001 1 "SL105" "Lahore" "Islamabad" "Daily 18:30" 13 "Economy" 12500 1
+1002 2 "SL103" "Lahore" "Karachi" "Daily 11:30" 5 "Economy" 16000 1
+1003 3 "SL105" "Lahore" "Islamabad" "Daily 18:30" 14 "Business" 25000 1
